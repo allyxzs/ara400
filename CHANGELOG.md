@@ -1,5 +1,14 @@
 # Changelog
 
+## Catálogo 413–419, 425, 430, 431, 433 — 2026-12-14
+
+- Entradas 413–419, 425, 430, 431 e 433 adicionadas ao catálogo
+  (33 agentes, 8 categorias, 6 linguagens): 413 Eco, 414 Trilho,
+  415 Interruptor, 416 Passaporte, 417 Molde, 418 Sino, 419 Adega,
+  425 Tremor, 430 Metrô, 431 Vinil e 433 Inventário, com slogans e portas.
+- `assets/grafico.svg` regenerado para os 33 agentes; README e verify.py
+  atualizados para os novos números.
+
 ## Catálogo 401–412 — 2026-12-14
 
 - Entradas 401–412 adicionadas ao catálogo (22 agentes, 8 categorias,

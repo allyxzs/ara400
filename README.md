@@ -19,7 +19,7 @@ Cada ARA 4xx é um agente especialista em uma tarefa — publicar, organizar, mo
 
 O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, filtros por categoria e linguagem, e as estatísticas da linha — tudo em um único `index.html` na raiz do repositório (é esse arquivo que o GitHub Pages publica), sem dependências.
 
-![Mapa do catálogo: o hub Orquestra organiza 22 agentes em 8 categorias](assets/grafico.svg)
+![Mapa do catálogo: o hub Orquestra organiza 33 agentes em 8 categorias](assets/grafico.svg)
 
 ![A família completa no catálogo](assets/print-1-familia.png)
 
@@ -39,16 +39,27 @@ O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, 
 | [410](https://github.com/allyxzs/ara410) | Acessa | Engenharia | TypeScript | Acessibilidade de HTML local (WCAG) |
 | [411](https://github.com/allyxzs/ara411) | Cofre | Segurança | Python | Segredos em repouso, só local e máscara |
 | [412](https://github.com/allyxzs/ara412) | Ritmo | Engenharia | Go | Saúde do histórico Git, sem rede |
+| [413](https://github.com/allyxzs/ara413) | Eco | Engenharia | Go | Logs: assinaturas de erro e picos, local |
+| [414](https://github.com/allyxzs/ara414) | Trilho | Engenharia | Python | Migrações auditadas sem executar SQL |
+| [415](https://github.com/allyxzs/ara415) | Interruptor | Engenharia | TypeScript | Feature flags mortas, fantasmas e ciclos |
+| [416](https://github.com/allyxzs/ara416) | Passaporte | Engenharia | Python | i18n: chaves, órfãs e placeholders |
+| [417](https://github.com/allyxzs/ara417) | Molde | Engenharia | Go | Schemas × payloads JSON e drift |
+| [418](https://github.com/allyxzs/ara418) | Sino | Engenharia | Rust | Cron: colisões e horários impossíveis |
+| [419](https://github.com/allyxzs/ara419) | Adega | Engenharia | Go | Cache e artefatos, somente leitura |
 | [420](https://github.com/allyxzs/ara420) | Studio | Criação | JavaScript | Estúdio visual para posts, stories e convites |
 | [421](https://github.com/allyxzs/ara421) | Cloud Publisher | Publicação | JavaScript | Do ZIP ao repositório GitHub pela API |
 | [422](https://github.com/allyxzs/ara422) | Social Profile Monitor | Social | HTML | Seguidores × seguidos, análise local sem senha |
 | [423](https://github.com/allyxzs/ara423) | Organizador de Documentos | Organização | Python | Sugere nomes e pastas temáticas localmente |
 | [424](https://github.com/allyxzs/ara424) | Verificador de Consenso e Fatos | Informação | HTML | Alegações com perspectivas e fontes |
+| [425](https://github.com/allyxzs/ara425) | Tremor | Engenharia | Python | Testes flaky com magnitude e evidência |
 | [426](https://github.com/allyxzs/ara426) | Pulse | Monitoramento | Python | Saúde, latência e histórico de sites e APIs |
 | [427](https://github.com/allyxzs/ara427) | Seu dia, em movimento | Organização | HTML | Planejamento pessoal em próximos passos |
 | [428](https://github.com/allyxzs/ara428) | Social Signals | Social | HTML | Novos seguidores e curtidas em um painel |
 | [429](https://github.com/allyxzs/ara429) | RepoDNA | Engenharia | Python | Identidade e arquitetura do repositório |
+| [430](https://github.com/allyxzs/ara430) | Metrô | Engenharia | TypeScript | Monorepo: ciclos, órfãos e ordem de build |
+| [431](https://github.com/allyxzs/ara431) | Vinil | Engenharia | Python | Release notes de tags e commits locais |
 | [432](https://github.com/allyxzs/ara432) | Regressa | Engenharia | Python | Plano de testes a partir do git diff |
+| [433](https://github.com/allyxzs/ara433) | Inventário | Engenharia | Go | SBOM local com ficha por componente |
 
 ![Busca por "pulse" encontrando o ARA 426](assets/print-2-busca.png)
 
@@ -80,7 +91,7 @@ Ou use direto a versão publicada: https://allyxzs.github.io/ara400/
 
 ## Privacidade
 
-O Orquestra é um **catálogo estático**: os 22 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
+O Orquestra é um **catálogo estático**: os 33 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
 
 ## Testes
 
