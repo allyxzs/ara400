@@ -1,0 +1,8 @@
+# O produto é o index.html (hub single-file publicado no GitHub Pages).
+# verify.py e capture.py são ferramentas de verificação/captura, não o produto.
+*.html linguist-language=HTML linguist-detectable=true
+*.py linguist-detectable=false
+*.md linguist-detectable=false
+*.svg linguist-detectable=false
+assets/*.gif linguist-detectable=false
+assets/*.png linguist-detectable=false

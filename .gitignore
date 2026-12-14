@@ -1,0 +1,16 @@
+# Python (ferramentas verify.py / capture.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Capturas geradas fora do repositório (as versionadas ficam em assets/)
+capturas/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
