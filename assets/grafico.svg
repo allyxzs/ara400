@@ -1,72 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-labelledby="titulo desc">
-  <title id="titulo">ARA 400 Orquestra — mapa do catálogo da família ARA 400</title>
-  <desc id="desc">O hub Orquestra (index.html único) organiza 10 agentes em 7 categorias: Criação, Publicação, Social, Organização, Informação, Monitoramento e Engenharia.</desc>
-  <defs>
-    <style>
-      .fundo{fill:#14101f}
-      .hub{fill:#261d3f;stroke:#ff7aa8;stroke-width:2.5}
-      .cat{fill:#1e1830;stroke:#9d8cff;stroke-width:1.5}
-      .agente{fill:#1e1830;stroke-width:1.5}
-      .linha{fill:none;stroke:#3a2d5e;stroke-width:2}
-      .titulo{font:700 30px system-ui,sans-serif;fill:#f3eefc}
-      .sub{font:15px system-ui,sans-serif;fill:#b9aede}
-      .cat-t{font:700 14px system-ui,sans-serif;fill:#9d8cff;text-anchor:middle}
-      .num{font:800 15px system-ui,sans-serif;text-anchor:middle}
-      .nome{font:12px system-ui,sans-serif;fill:#f3eefc;text-anchor:middle}
-      .lang{font:11px system-ui,sans-serif;fill:#50d9a0;text-anchor:middle}
-      .nota{font:13px system-ui,sans-serif;fill:#b9aede;text-anchor:middle}
-    </style>
-  </defs>
-  <rect class="fundo" width="980" height="560" rx="18"/>
-  <text class="titulo" x="490" y="46" text-anchor="middle">🎻 ARA 400 Orquestra</text>
-  <text class="sub" x="490" y="70" text-anchor="middle">um index.html · catálogo estático · busca + filtros por categoria e linguagem</text>
-
-  <!-- hub -->
-  <rect class="hub" x="330" y="92" width="320" height="58" rx="14"/>
-  <text class="num" x="490" y="118" fill="#ff7aa8">HUB / CATÁLOGO</text>
-  <text class="nome" x="490" y="138">10 agentes · 7 categorias · 3 linguagens</text>
-
-  <!-- ramificações hub -> categorias -->
-  <path class="linha" d="M490 150 V182 M82 182 H898 M82 182 V214 M218 182 V214 M354 182 V214 M490 182 V214 M626 182 V214 M762 182 V214 M898 182 V214"/>
-
-  <!-- categorias -->
-  <g>
-    <rect class="cat" x="20" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="82" y="239">Criação</text>
-    <rect class="cat" x="156" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="218" y="239">Publicação</text>
-    <rect class="cat" x="292" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="354" y="239">Social</text>
-    <rect class="cat" x="428" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="490" y="239">Organização</text>
-    <rect class="cat" x="564" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="626" y="239">Informação</text>
-    <rect class="cat" x="700" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="762" y="239">Monitoramento</text>
-    <rect class="cat" x="836" y="214" width="124" height="40" rx="10"/><text class="cat-t" x="898" y="239">Engenharia</text>
-  </g>
-
-  <!-- agentes: linha 1 -->
-  <g>
-    <rect class="agente" x="20" y="282" width="124" height="72" rx="10" stroke="#ff7aa8"/>
-    <text class="num" x="82" y="308" fill="#ff7aa8">ARA 420</text><text class="nome" x="82" y="328">Studio</text><text class="lang" x="82" y="345">JavaScript</text>
-    <rect class="agente" x="156" y="282" width="124" height="72" rx="10" stroke="#5ec8e6"/>
-    <text class="num" x="218" y="308" fill="#5ec8e6">ARA 421</text><text class="nome" x="218" y="328">Cloud Publisher</text><text class="lang" x="218" y="345">JavaScript</text>
-    <rect class="agente" x="292" y="282" width="124" height="72" rx="10" stroke="#9d8cff"/>
-    <text class="num" x="354" y="308" fill="#9d8cff">ARA 422</text><text class="nome" x="354" y="328">Social Profile</text><text class="lang" x="354" y="345">HTML</text>
-    <rect class="agente" x="428" y="282" width="124" height="72" rx="10" stroke="#50d9a0"/>
-    <text class="num" x="490" y="308" fill="#50d9a0">ARA 423</text><text class="nome" x="490" y="328">Organizador</text><text class="lang" x="490" y="345">Python</text>
-    <rect class="agente" x="564" y="282" width="124" height="72" rx="10" stroke="#ffd166"/>
-    <text class="num" x="626" y="308" fill="#ffd166">ARA 424</text><text class="nome" x="626" y="328">Verificador</text><text class="lang" x="626" y="345">HTML</text>
-    <rect class="agente" x="700" y="282" width="124" height="72" rx="10" stroke="#ff9f68"/>
-    <text class="num" x="762" y="308" fill="#ff9f68">ARA 426</text><text class="nome" x="762" y="328">Pulse</text><text class="lang" x="762" y="345">Python</text>
-    <rect class="agente" x="836" y="282" width="124" height="72" rx="10" stroke="#70dfbd"/>
-    <text class="num" x="898" y="308" fill="#70dfbd">ARA 429</text><text class="nome" x="898" y="328">RepoDNA</text><text class="lang" x="898" y="345">Python</text>
-  </g>
-  <!-- agentes: linha 2 (categorias com dois agentes) -->
-  <g>
-    <rect class="agente" x="292" y="370" width="124" height="72" rx="10" stroke="#f28bff"/>
-    <text class="num" x="354" y="396" fill="#f28bff">ARA 428</text><text class="nome" x="354" y="416">Social Signals</text><text class="lang" x="354" y="433">HTML</text>
-    <rect class="agente" x="428" y="370" width="124" height="72" rx="10" stroke="#7ee0c3"/>
-    <text class="num" x="490" y="396" fill="#7ee0c3">ARA 427</text><text class="nome" x="490" y="416">Seu dia, em mov.</text><text class="lang" x="490" y="433">HTML</text>
-    <rect class="agente" x="836" y="370" width="124" height="72" rx="10" stroke="#8ab6ff"/>
-    <text class="num" x="898" y="396" fill="#8ab6ff">ARA 432</text><text class="nome" x="898" y="416">Regressa</text><text class="lang" x="898" y="433">Python</text>
-  </g>
-
-  <text class="nota" x="490" y="492">catálogo mantido à mão a partir dos READMEs reais · sem consulta à API do GitHub · 100% local-first por princípio</text>
-  <text class="nota" x="490" y="518">cada cartão do hub aponta para github.com/allyxzs/ara&lt;número&gt;</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" role="img" aria-labelledby="titulo desc">
+<title id="titulo">ARA 400 Orquestra — mapa do catálogo da família ARA 400</title>
+<desc id="desc">O hub Orquestra organiza 22 agentes em 8 categorias e 6 linguagens.</desc>
+<style>.fundo{fill:#14101f}.hub{fill:#261d3f;stroke:#ff7aa8;stroke-width:2.5}.agente{fill:#1e1830;stroke-width:1.5}.titulo{font:700 30px system-ui,sans-serif;fill:#f3eefc}.sub{font:15px system-ui,sans-serif;fill:#b9aede}.num{font:800 15px system-ui,sans-serif;text-anchor:middle}.nome{font:12px system-ui,sans-serif;fill:#f3eefc;text-anchor:middle}.lang{font:11px system-ui,sans-serif;fill:#50d9a0;text-anchor:middle}.nota{font:13px system-ui,sans-serif;fill:#b9aede;text-anchor:middle}</style>
+<rect class="fundo" width="980" height="640" rx="18"/>
+<text class="titulo" x="490" y="46" text-anchor="middle">🎻 ARA 400 Orquestra</text>
+<text class="sub" x="490" y="70" text-anchor="middle">um index.html · catálogo estático · busca + filtros por categoria e linguagem</text>
+<rect class="hub" x="330" y="92" width="320" height="58" rx="14"/><text class="num" x="490" y="118" fill="#ff7aa8">HUB / CATÁLOGO</text><text class="nome" x="490" y="138">22 agentes · 8 categorias · 6 linguagens</text>
+<rect class="agente" x="22" y="190" width="146" height="66" rx="10" stroke="#ffd166"/><text class="num" x="95" y="214" fill="#ffd166">ARA 401</text><text class="nome" x="95" y="232">Sentinela</text><text class="lang" x="95" y="248">HTML</text>
+<rect class="agente" x="180" y="190" width="146" height="66" rx="10" stroke="#5ec8e6"/><text class="num" x="253" y="214" fill="#5ec8e6">ARA 402</text><text class="nome" x="253" y="232">Lastro</text><text class="lang" x="253" y="248">Go</text>
+<rect class="agente" x="338" y="190" width="146" height="66" rx="10" stroke="#50d9a0"/><text class="num" x="411" y="214" fill="#50d9a0">ARA 403</text><text class="nome" x="411" y="232">Cobertura Viva</text><text class="lang" x="411" y="248">TypeScript</text>
+<rect class="agente" x="496" y="190" width="146" height="66" rx="10" stroke="#ff9f68"/><text class="num" x="569" y="214" fill="#ff9f68">ARA 404</text><text class="nome" x="569" y="232">Desbaste</text><text class="lang" x="569" y="248">Go</text>
+<rect class="agente" x="654" y="190" width="146" height="66" rx="10" stroke="#f28bff"/><text class="num" x="727" y="214" fill="#f28bff">ARA 405</text><text class="nome" x="727" y="232">DocViva</text><text class="lang" x="727" y="248">Python</text>
+<rect class="agente" x="812" y="190" width="146" height="66" rx="10" stroke="#8ab6ff"/><text class="num" x="885" y="214" fill="#8ab6ff">ARA 406</text><text class="nome" x="885" y="232">Ponte</text><text class="lang" x="885" y="248">TypeScript</text>
+<rect class="agente" x="22" y="268" width="146" height="66" rx="10" stroke="#7ee0c3"/><text class="num" x="95" y="292" fill="#7ee0c3">ARA 407</text><text class="nome" x="95" y="310">Fôlego</text><text class="lang" x="95" y="326">Rust</text>
+<rect class="agente" x="180" y="268" width="146" height="66" rx="10" stroke="#ffd166"/><text class="num" x="253" y="292" fill="#ffd166">ARA 408</text><text class="nome" x="253" y="310">Contrato</text><text class="lang" x="253" y="326">Go</text>
+<rect class="agente" x="338" y="268" width="146" height="66" rx="10" stroke="#ff7aa8"/><text class="num" x="411" y="292" fill="#ff7aa8">ARA 409</text><text class="nome" x="411" y="310">Ambiente</text><text class="lang" x="411" y="326">Python</text>
+<rect class="agente" x="496" y="268" width="146" height="66" rx="10" stroke="#ffe14d"/><text class="num" x="569" y="292" fill="#ffe14d">ARA 410</text><text class="nome" x="569" y="310">Acessa</text><text class="lang" x="569" y="326">TypeScript</text>
+<rect class="agente" x="654" y="268" width="146" height="66" rx="10" stroke="#c9a86a"/><text class="num" x="727" y="292" fill="#c9a86a">ARA 411</text><text class="nome" x="727" y="310">Cofre</text><text class="lang" x="727" y="326">Python</text>
+<rect class="agente" x="812" y="268" width="146" height="66" rx="10" stroke="#9d8cff"/><text class="num" x="885" y="292" fill="#9d8cff">ARA 412</text><text class="nome" x="885" y="310">Ritmo</text><text class="lang" x="885" y="326">Go</text>
+<rect class="agente" x="22" y="346" width="146" height="66" rx="10" stroke="#ff7aa8"/><text class="num" x="95" y="370" fill="#ff7aa8">ARA 420</text><text class="nome" x="95" y="388">Studio</text><text class="lang" x="95" y="404">JavaScript</text>
+<rect class="agente" x="180" y="346" width="146" height="66" rx="10" stroke="#5ec8e6"/><text class="num" x="253" y="370" fill="#5ec8e6">ARA 421</text><text class="nome" x="253" y="388">Cloud Publisher</text><text class="lang" x="253" y="404">JavaScript</text>
+<rect class="agente" x="338" y="346" width="146" height="66" rx="10" stroke="#9d8cff"/><text class="num" x="411" y="370" fill="#9d8cff">ARA 422</text><text class="nome" x="411" y="388">Social Profile</text><text class="lang" x="411" y="404">HTML</text>
+<rect class="agente" x="496" y="346" width="146" height="66" rx="10" stroke="#50d9a0"/><text class="num" x="569" y="370" fill="#50d9a0">ARA 423</text><text class="nome" x="569" y="388">Organizador</text><text class="lang" x="569" y="404">Python</text>
+<rect class="agente" x="654" y="346" width="146" height="66" rx="10" stroke="#ffd166"/><text class="num" x="727" y="370" fill="#ffd166">ARA 424</text><text class="nome" x="727" y="388">Verificador</text><text class="lang" x="727" y="404">HTML</text>
+<rect class="agente" x="812" y="346" width="146" height="66" rx="10" stroke="#ff9f68"/><text class="num" x="885" y="370" fill="#ff9f68">ARA 426</text><text class="nome" x="885" y="388">Pulse</text><text class="lang" x="885" y="404">Python</text>
+<rect class="agente" x="22" y="424" width="146" height="66" rx="10" stroke="#7ee0c3"/><text class="num" x="95" y="448" fill="#7ee0c3">ARA 427</text><text class="nome" x="95" y="466">Seu dia</text><text class="lang" x="95" y="482">HTML</text>
+<rect class="agente" x="180" y="424" width="146" height="66" rx="10" stroke="#f28bff"/><text class="num" x="253" y="448" fill="#f28bff">ARA 428</text><text class="nome" x="253" y="466">Social Signals</text><text class="lang" x="253" y="482">HTML</text>
+<rect class="agente" x="338" y="424" width="146" height="66" rx="10" stroke="#70dfbd"/><text class="num" x="411" y="448" fill="#70dfbd">ARA 429</text><text class="nome" x="411" y="466">RepoDNA</text><text class="lang" x="411" y="482">Python</text>
+<rect class="agente" x="496" y="424" width="146" height="66" rx="10" stroke="#8ab6ff"/><text class="num" x="569" y="448" fill="#8ab6ff">ARA 432</text><text class="nome" x="569" y="466">Regressa</text><text class="lang" x="569" y="482">Python</text>
+<text class="nota" x="490" y="604">catálogo mantido à mão a partir dos READMEs reais · sem consulta à API do GitHub · 100% local-first por princípio</text>
+<text class="nota" x="490" y="626">cada cartão do hub aponta para github.com/allyxzs/ara&lt;número&gt;</text></svg>
