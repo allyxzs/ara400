@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Smoke check do Orquestra
+        run: |
+          test -f index.html
+          grep -q "ARA 400 Orquestra" index.html
+          grep -q "window.Orquestra" index.html
+          python3 -m py_compile verify.py capture.py
+          echo "smoke OK"
