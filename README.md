@@ -19,7 +19,7 @@ Cada ARA 4xx é um agente especialista em uma tarefa — publicar, organizar, mo
 
 O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, filtros por categoria e linguagem, e as estatísticas da linha — tudo em um único `index.html` na raiz do repositório (é esse arquivo que o GitHub Pages publica), sem dependências.
 
-![Mapa do catálogo: o hub Orquestra organiza 33 agentes em 8 categorias](assets/grafico.svg)
+![Mapa do catálogo: o hub Orquestra organiza 69 agentes em 8 categorias](assets/grafico.svg)
 
 ![A família completa no catálogo](assets/print-1-familia.png)
 
@@ -60,6 +60,42 @@ O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, 
 | [431](https://github.com/allyxzs/ara431) | Vinil | Engenharia | Python | Release notes de tags e commits locais |
 | [432](https://github.com/allyxzs/ara432) | Regressa | Engenharia | Python | Plano de testes a partir do git diff |
 | [433](https://github.com/allyxzs/ara433) | Inventário | Engenharia | Go | SBOM local com ficha por componente |
+| [434](https://github.com/allyxzs/ara434) | Bússola | Engenharia | Go | TODO/FIXME com idade e autor, via git blame |
+| [435](https://github.com/allyxzs/ara435) | Prisma | Engenharia | TypeScript | Complexidade ciclomática e aninhamento por função |
+| [436](https://github.com/allyxzs/ara436) | Encanamento | Engenharia | Python | Workflows do GitHub Actions auditados localmente |
+| [437](https://github.com/allyxzs/ara437) | Alfândega | Engenharia | Go | Dockerfile e compose inspecionados sem executar |
+| [438](https://github.com/allyxzs/ara438) | Sonda | Engenharia | Rust | Logs SQL e EXPLAIN sem conectar no banco |
+| [439](https://github.com/allyxzs/ara439) | Arquivo | Engenharia | Python | Backup conferido com ensaio de restauração |
+| [440](https://github.com/allyxzs/ara440) | Lupa | Engenharia | Go | Busca semântica local com TF-IDF |
+| [441](https://github.com/allyxzs/ara441) | Teia | Engenharia | TypeScript | Grafo de imports, ciclos e profundidade |
+| [442](https://github.com/allyxzs/ara442) | Fila | Engenharia | Python | Filas e mensageria por configs e logs |
+| [443](https://github.com/allyxzs/ara443) | Forja | Engenharia | Go | Fixtures determinísticas com hash conferido |
+| [444](https://github.com/allyxzs/ara444) | Farol | Engenharia | Python | Métricas, traces e logs estruturados |
+| [445](https://github.com/allyxzs/ara445) | Costura | Engenharia | TypeScript | Rotas e tipos front × back conferidos |
+| [446](https://github.com/allyxzs/ara446) | Moinho | Engenharia | Rust | Perfil de build lido dos logs, sem compilar |
+| [447](https://github.com/allyxzs/ara447) | Ponteiro | Engenharia | Python | Unsafe e FFI sob auditoria heurística |
+| [448](https://github.com/allyxzs/ara448) | Coral | Engenharia | TypeScript | Docstrings e JSDoc: cobertura por módulo |
+| [449](https://github.com/allyxzs/ara449) | Trena | Engenharia | Python | Estimativa com pontos de função e COCOMO |
+| [450](https://github.com/allyxzs/ara450) | Cúpula | Engenharia | Go | Saúde do repo por sinais locais, sem rede |
+| [451](https://github.com/allyxzs/ara451) | Antena | Engenharia | TypeScript | WebSockets e SSE auditados localmente |
+| [452](https://github.com/allyxzs/ara452) | Roda | Engenharia | Python | Paginação offset × cursor simulada |
+| [453](https://github.com/allyxzs/ara453) | Caderno | Engenharia | Go | ADRs gerados e auditados sem sobrescrever |
+| [454](https://github.com/allyxzs/ara454) | Peneira | Segurança | Python | Entrada e sanitização sob validação heurística |
+| [455](https://github.com/allyxzs/ara455) | Turno | Engenharia | TypeScript | Plantão e cobertura a partir de arquivos locais |
+| [456](https://github.com/allyxzs/ara456) | Chaveiro | Segurança | Go | Chaves SSH e certificados, só metadados |
+| [457](https://github.com/allyxzs/ara457) | Espelho | Engenharia | Python | Config dev × staging × prod, só hashes |
+| [458](https://github.com/allyxzs/ara458) | Trama | Engenharia | TypeScript | CSS e design tokens analisados localmente |
+| [459](https://github.com/allyxzs/ara459) | Poço | Engenharia | Rust | Pool de conexões e timeouts auditados |
+| [460](https://github.com/allyxzs/ara460) | Muralha | Segurança | Go | CORS e headers por configs e respostas salvas |
+| [461](https://github.com/allyxzs/ara461) | Selo | Engenharia | Python | Licenças: permissivas × copyleft e conflitos |
+| [462](https://github.com/allyxzs/ara462) | Âncora | Engenharia | Go | Peso de assets web contra o orçamento |
+| [464](https://github.com/allyxzs/ara464) | Laço | Engenharia | TypeScript | Regex e ReDoS testados com limite local |
+| [465](https://github.com/allyxzs/ara465) | Fuso | Engenharia | Rust | Datas e fusos: ingênuo, ambíguo e DST |
+| [466](https://github.com/allyxzs/ara466) | Grafia | Engenharia | Python | Unicode: mojibake, invisíveis e homóglifos |
+| [467](https://github.com/allyxzs/ara467) | Protocolo | Engenharia | Go | Protobuf: campos, reserved e quebras de wire |
+| [468](https://github.com/allyxzs/ara468) | Consulta | Engenharia | TypeScript | GraphQL: paginação, deprecados e profundidade |
+| [469](https://github.com/allyxzs/ara469) | Alicerce | Engenharia | Rust | Terraform: público, criptografia e pins |
+| [470](https://github.com/allyxzs/ara470) | Timão | Engenharia | Python | Kubernetes: limites, probes e privilégios |
 
 ![Busca por "pulse" encontrando o ARA 426](assets/print-2-busca.png)
 
@@ -91,7 +127,7 @@ Ou use direto a versão publicada: https://allyxzs.github.io/ara400/
 
 ## Privacidade
 
-O Orquestra é um **catálogo estático**: os 33 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
+O Orquestra é um **catálogo estático**: os 69 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
 
 ## Testes
 

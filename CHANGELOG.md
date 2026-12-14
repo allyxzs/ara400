@@ -1,5 +1,13 @@
 # Changelog
 
+## Catálogo 434–462, 464–470 — 2026-12-14
+
+- Entradas 434–462 e 464–470 adicionadas ao catálogo (69 agentes,
+  8 categorias, 6 linguagens; o 463 ficou livre e não tem entrada):
+  434 Bússola, 435 Prisma, 436 Encanamento, 437 Alfândega, 438 Sonda, 439 Arquivo, 440 Lupa, 441 Teia, 442 Fila, 443 Forja, 444 Farol, 445 Costura, 446 Moinho, 447 Ponteiro, 448 Coral, 449 Trena, 450 Cúpula, 451 Antena, 452 Roda, 453 Caderno, 454 Peneira, 455 Turno, 456 Chaveiro, 457 Espelho, 458 Trama, 459 Poço, 460 Muralha, 461 Selo, 462 Âncora, 464 Laço, 465 Fuso, 466 Grafia, 467 Protocolo, 468 Consulta, 469 Alicerce, 470 Timão, com slogans e portas.
+- `assets/grafico.svg` regenerado para os 69 agentes; README e verify.py
+  atualizados para os novos números.
+
 ## Catálogo 413–419, 425, 430, 431, 433 — 2026-12-14
 
 - Entradas 413–419, 425, 430, 431 e 433 adicionadas ao catálogo
