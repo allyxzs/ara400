@@ -5,7 +5,7 @@ on:
   pull_request:
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Smoke check do Orquestra
