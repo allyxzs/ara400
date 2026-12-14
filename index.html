@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 400 Orquestra — a família ARA 400</title>
+<meta name="description" content="Hub da família ARA 400: agentes locais, privados e especializados. Catálogo com busca, filtros e estatísticas.">
+<style>
+:root{--bg:#14101f;--painel:#1e1830;--painel2:#261d3f;--texto:#f3eefc;--suave:#b9aede;--rosa:#ff7aa8;--lilas:#9d8cff;--verde:#50d9a0;--amarelo:#ffd166;--azul:#5ec8e6;--borda:#3a2d5e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 520px at 80% -10%,#3a2566 0,transparent 60%),radial-gradient(800px 420px at -10% 10%,#4a1f45 0,transparent 55%),var(--bg);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+a{color:var(--azul)}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 56px}
+header{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:26px 0 8px}
+#lia{image-rendering:pixelated;width:96px;height:96px;flex:0 0 auto}
+h1{font-size:clamp(30px,6vw,48px);margin:0;line-height:1.1}
+h1 .num{color:var(--rosa)}
+.sub{color:var(--suave);font-size:clamp(15px,2.6vw,19px);margin:6px 0 0;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0}
+.stat{background:var(--painel);border:1px solid var(--borda);border-radius:14px;padding:14px 16px}
+.stat b{font-size:30px;display:block;line-height:1.1}
+.stat span{color:var(--suave);font-size:13px}
+h2{font-size:24px;margin:34px 0 12px}
+.principios{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.principio{background:var(--painel);border:1px solid var(--borda);border-radius:14px;padding:16px}
+.principio h3{margin:0 0 6px;font-size:17px}
+.principio p{margin:0;color:var(--suave);font-size:14px}
+.controles{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.controles input,.controles select{background:var(--painel2);color:var(--texto);border:1px solid var(--borda);border-radius:10px;padding:10px 12px;font-size:15px}
+.controles input{flex:1 1 220px;min-width:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{background:var(--painel2);color:var(--texto);border:1px solid var(--borda);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--rosa);color:#2a0f1c;border-color:var(--rosa);font-weight:700}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,var(--painel2),var(--painel));border:1px solid var(--borda);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card .topo{display:flex;align-items:center;gap:12px}
+.icone{width:44px;height:44px;flex:0 0 auto;border-radius:12px;background:#17112a;display:grid;place-items:center}
+.icone canvas{image-rendering:pixelated;width:32px;height:32px}
+.card h3{margin:0;font-size:19px}
+.numero{color:var(--rosa);font-weight:800}
+.funcao{color:var(--suave);font-size:14px;margin:0;flex:1}
+.meta{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;border:1px solid var(--borda);border-radius:999px;padding:2px 10px;color:var(--suave)}
+.tag.lang{color:var(--verde);border-color:#275c46}
+.tag.cat{color:var(--lilas)}
+.card a.repo{font-weight:700;text-decoration:none}
+.card a.repo:hover{text-decoration:underline}
+.vazio{color:var(--suave);border:1px dashed var(--borda);border-radius:14px;padding:22px;text-align:center}
+footer{color:var(--suave);font-size:13px;margin-top:44px;border-top:1px solid var(--borda);padding-top:16px}
+@media (max-width:480px){.grade{grid-template-columns:1fr}#lia{width:72px;height:72px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<canvas id="lia" width="16" height="16" role="img" aria-label="Lia, mascote da família ARA 400, em pixel art"></canvas>
+<div>
+<h1>ARA <span class="num">400</span> Orquestra</h1>
+<p class="sub">O hub da família ARA 400: agentes locais, privados e especializados — cada número, uma função; todos rodando perto de você, sem mandar seus dados pra longe.</p>
+</div>
+</header>
+
+<section class="stats" aria-label="Estatísticas da família">
+<div class="stat"><b id="st-agentes">–</b><span>agentes catalogados</span></div>
+<div class="stat"><b id="st-categorias">–</b><span>categorias</span></div>
+<div class="stat"><b id="st-linguagens">–</b><span>linguagens</span></div>
+<div class="stat"><b>100%</b><span>local-first por princípio</span></div>
+</section>
+
+<h2>O que é a linha 400</h2>
+<div class="principios">
+<div class="principio"><h3>🏠 Local-first</h3><p>Os agentes da família rodam na sua máquina ou no seu navegador. Seus arquivos, listas e código não precisam viajar pra um servidor de terceiros.</p></div>
+<div class="principio"><h3>🔒 Privacidade por desenho</h3><p>Sem senha pedida, sem login forçado, sem automação escondida: você revisa e decide cada ação, como no monitor social do 422.</p></div>
+<div class="principio"><h3>🎯 Um número, uma função</h3><p>Cada ARA 4xx é especialista em uma tarefa — publicar, organizar, monitorar, planejar, verificar. O Orquestra reúne todos num só painel.</p></div>
+</div>
+
+<h2>Catálogo da família</h2>
+<div class="controles">
+<input id="busca" type="search" placeholder="Buscar por nome, número ou função…" aria-label="Buscar agentes da família ARA 400">
+<select id="filtro-lang" aria-label="Filtrar por linguagem"></select>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+<p id="resultado" aria-live="polite" style="color:var(--suave);margin:0 0 12px"></p>
+<div class="grade" id="grade"></div>
+<div class="vazio" id="vazio" hidden>Nenhum agente encontrado com esses filtros. Tente outra busca. 🔍</div>
+
+<footer>
+<p>ARA 400 Orquestra · catálogo mantido à mão a partir dos READMEs reais de cada repositório · feito em um único arquivo HTML, sem dependências.</p>
+<p>Os próximos números da família entram aqui conforme nascem. 🎻</p>
+</footer>
+</div>
+
+<script>
+"use strict";
+const AGENTES=[
+ {n:420,nome:"Studio",cat:"Criação",lang:"JavaScript",cor:"#ff7aa8",funcao:"Estúdio visual no navegador para criar posts, stories e convites: modelos prontos e editor de arrastar para montar a arte e compartilhar."},
+ {n:421,nome:"Cloud Publisher",cat:"Publicação",lang:"JavaScript",cor:"#5ec8e6",funcao:"Do arquivo ZIP ao repositório GitHub: valida a estrutura do projeto e publica os arquivos pela API, em repo existente ou novo."},
+ {n:422,nome:"Social Profile Monitor",cat:"Social",lang:"HTML",cor:"#9d8cff",funcao:"Compara seguidores e contas seguidas a partir de arquivos JSON/CSV locais: mútuos, quem não segue de volta e lista de revisão manual — sem senha e sem automação."},
+ {n:423,nome:"Organizador de Documentos",cat:"Organização",lang:"Python",cor:"#50d9a0",funcao:"Analisa documentos localmente (PDF, TXT, Markdown, CSV, HTML, JSON) e sugere nomes e pastas temáticas para você revisar antes de organizar."},
+ {n:424,nome:"Verificador de Consenso e Fatos",cat:"Informação",lang:"HTML",cor:"#ffd166",funcao:"Investiga alegações organizando resultados em perspectivas a favor, contra e contexto, com as fontes originais e os limites da heurística explícitos."},
+ {n:426,nome:"Pulse",cat:"Monitoramento",lang:"Python",cor:"#ff9f68",funcao:"Saúde dos seus serviços em um só lugar: disponibilidade, latência e histórico de sites e APIs, com verificações guardadas em SQLite local."},
+ {n:427,nome:"Seu dia, em movimento",cat:"Organização",lang:"HTML",cor:"#7ee0c3",funcao:"Agente de planejamento pessoal que transforma listas longas em próximos passos possíveis, por prioridade e prazo, salvo no navegador."},
+ {n:428,nome:"Social Signals",cat:"Social",lang:"HTML",cor:"#f28bff",funcao:"Os sinais importantes das suas redes em um painel: novos seguidores e curtidas em linha do tempo ao vivo, com histórico local de até 500 eventos."},
+ {n:429,nome:"RepoDNA",cat:"Engenharia",lang:"Python",cor:"#70dfbd",funcao:"Analisador de identidade de software: lê a arquitetura por trás do repositório e mostra a história que o código conta."},
+ {n:432,nome:"Regressa",cat:"Engenharia",lang:"Python",cor:"#8ab6ff",funcao:"Lê o git diff, prioriza riscos de regressão e sugere cenários concretos de teste para acompanhar cada mudança."}
+];
+const LIA_COLORS={H:"#99293f",S:"#eaa886",E:"#2f6fd0",B:"#23232b",W:"#f5f5f5"};
+const LIA_MAP=["....HHHHHHHH....","...HHHHHHHHHH...","..HHHHHHHHHHHH..","..HHSSSSSSSSHH..","..HSSSSSSSSSSH..","..HSSESSSSESSH..","..HSSSSSSSSSSH..","...SSSSSSSSSS...","...SSSSSSSSSS...","....HHHHHHHH....","...HHHHHHHHHH...","..HHHHBBBBHHHH..","..HHHBBBBBBHHH..","..HHBBBBBBBBHH..","...BBBBBBBBBB...","...WW......WW..."];
+(function(){const c=document.getElementById("lia"),x=c.getContext("2d");let opacos=0;
+LIA_MAP.forEach((r,y)=>{[...r].forEach((ch,px)=>{if(LIA_COLORS[ch]){x.fillStyle=LIA_COLORS[ch];x.fillRect(px,y,1,1);opacos++;}});});
+window.__liaOpacos=opacos;})();
+// Ícone 16x16 desenhado em código: nota musical sobre fundo da cor do agente
+function icone(cor){const c=document.createElement("canvas");c.width=c.height=16;const x=c.getContext("2d");
+x.fillStyle=cor;x.beginPath();x.arc(5,12,3,0,7);x.fill();x.fillRect(7,2,2,10);x.fillRect(7,2,6,3);return c;}
+const grade=document.getElementById("grade"),busca=document.getElementById("busca"),
+selLang=document.getElementById("filtro-lang"),chips=document.getElementById("chips"),
+vazio=document.getElementById("vazio"),resultado=document.getElementById("resultado");
+let catAtiva="Todas";
+const categorias=["Todas",...new Set(AGENTES.map(a=>a.cat))];
+const linguagens=[...new Set(AGENTES.map(a=>a.lang))].sort();
+selLang.innerHTML='<option value="">Todas as linguagens</option>'+linguagens.map(l=>`<option>${l}</option>`).join("");
+categorias.forEach(cat=>{const b=document.createElement("button");b.className="chip";b.textContent=cat;
+b.setAttribute("aria-pressed",cat==="Todas"?"true":"false");b.setAttribute("aria-label","Categoria "+cat);
+b.onclick=()=>{catAtiva=cat;[...chips.children].forEach(c=>c.setAttribute("aria-pressed",c===b?"true":"false"));render();};
+chips.appendChild(b);});
+function filtrar(){const q=busca.value.trim().toLowerCase(),lang=selLang.value;
+return AGENTES.filter(a=>(catAtiva==="Todas"||a.cat===catAtiva)&&(!lang||a.lang===lang)&&
+(!q||`${a.n} ${a.nome} ${a.cat} ${a.lang} ${a.funcao}`.toLowerCase().includes(q)));}
+function render(){const lista=filtrar();grade.innerHTML="";
+lista.forEach(a=>{const card=document.createElement("article");card.className="card";
+card.innerHTML=`<div class="topo"><div class="icone"></div><h3><span class="numero">ARA ${a.n}</span> ${a.nome}</h3></div>
+<p class="funcao">${a.funcao}</p>
+<div class="meta"><span class="tag cat">${a.cat}</span><span class="tag lang">${a.lang}</span><span class="tag">local-first</span></div>
+<a class="repo" href="https://github.com/allyxzs/ara${a.n}" target="_blank" rel="noopener" aria-label="Abrir repositório do ARA ${a.n} ${a.nome} no GitHub">github.com/allyxzs/ara${a.n} ↗</a>`;
+card.querySelector(".icone").appendChild(icone(a.cor));grade.appendChild(card);});
+vazio.hidden=lista.length>0;
+resultado.textContent=lista.length===AGENTES.length?`Mostrando os ${lista.length} agentes da família.`:`${lista.length} de ${AGENTES.length} agentes.`;}
+busca.addEventListener("input",render);selLang.addEventListener("change",render);
+document.getElementById("st-agentes").textContent=AGENTES.length;
+document.getElementById("st-categorias").textContent=categorias.length-1;
+document.getElementById("st-linguagens").textContent=linguagens.length;
+render();
+window.Orquestra={AGENTES,filtrar,render,
+buscar(q){busca.value=q;render();return filtrar().map(a=>a.n);},
+categoria(c){catAtiva=c;render();return filtrar().map(a=>a.n);},
+linguagem(l){selLang.value=l;render();return filtrar().map(a=>a.n);},
+limpar(){busca.value="";selLang.value="";catAtiva="Todas";render();return filtrar().length;}};
+</script>
+</body>
+</html>
