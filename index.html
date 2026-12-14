@@ -13,7 +13,7 @@ a{color:var(--azul)}
 :focus-visible{outline:3px solid var(--amarelo);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 56px}
 header{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:26px 0 8px}
-#lia{image-rendering:pixelated;width:96px;height:96px;flex:0 0 auto}
+#emblema{width:96px;height:96px;flex:0 0 auto}
 h1{font-size:clamp(30px,6vw,48px);margin:0;line-height:1.1}
 h1 .num{color:var(--rosa)}
 .sub{color:var(--suave);font-size:clamp(15px,2.6vw,19px);margin:6px 0 0;max-width:640px}
@@ -48,13 +48,13 @@ h2{font-size:24px;margin:34px 0 12px}
 .card a.repo:hover{text-decoration:underline}
 .vazio{color:var(--suave);border:1px dashed var(--borda);border-radius:14px;padding:22px;text-align:center}
 footer{color:var(--suave);font-size:13px;margin-top:44px;border-top:1px solid var(--borda);padding-top:16px}
-@media (max-width:480px){.grade{grid-template-columns:1fr}#lia{width:72px;height:72px}}
+@media (max-width:480px){.grade{grid-template-columns:1fr}#emblema{width:72px;height:72px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<canvas id="lia" width="16" height="16" role="img" aria-label="Lia, mascote da família ARA 400, em pixel art"></canvas>
+<canvas id="emblema" width="192" height="192" role="img" aria-label="Emblema do Orquestra: batuta de regência sobre pauta musical"></canvas>
 <div>
 <h1>ARA <span class="num">400</span> Orquestra</h1>
 <p class="sub">O hub da família ARA 400: agentes locais, privados e especializados — cada número, uma função; todos rodando perto de você, sem mandar seus dados pra longe.</p>
@@ -94,6 +94,7 @@ footer{color:var(--suave);font-size:13px;margin-top:44px;border-top:1px solid va
 <script>
 "use strict";
 const AGENTES=[
+ {n:401,nome:"Sentinela",cat:"Segurança",lang:"HTML",cor:"#f2b04e",funcao:"Posto de vigia dos seus arquivos: registra a linha de base com SHA-256 no navegador e mostra o que mudou, sumiu ou apareceu — sem nada sair da máquina."},
  {n:420,nome:"Studio",cat:"Criação",lang:"JavaScript",cor:"#ff7aa8",funcao:"Estúdio visual no navegador para criar posts, stories e convites: modelos prontos e editor de arrastar para montar a arte e compartilhar."},
  {n:421,nome:"Cloud Publisher",cat:"Publicação",lang:"JavaScript",cor:"#5ec8e6",funcao:"Do arquivo ZIP ao repositório GitHub: valida a estrutura do projeto e publica os arquivos pela API, em repo existente ou novo."},
  {n:422,nome:"Social Profile Monitor",cat:"Social",lang:"HTML",cor:"#9d8cff",funcao:"Compara seguidores e contas seguidas a partir de arquivos JSON/CSV locais: mútuos, quem não segue de volta e lista de revisão manual — sem senha e sem automação."},
@@ -105,11 +106,16 @@ const AGENTES=[
  {n:429,nome:"RepoDNA",cat:"Engenharia",lang:"Python",cor:"#70dfbd",funcao:"Analisador de identidade de software: lê a arquitetura por trás do repositório e mostra a história que o código conta."},
  {n:432,nome:"Regressa",cat:"Engenharia",lang:"Python",cor:"#8ab6ff",funcao:"Lê o git diff, prioriza riscos de regressão e sugere cenários concretos de teste para acompanhar cada mudança."}
 ];
-const LIA_COLORS={H:"#99293f",S:"#eaa886",E:"#2f6fd0",B:"#23232b",W:"#f5f5f5"};
-const LIA_MAP=["....HHHHHHHH....","...HHHHHHHHHH...","..HHHHHHHHHHHH..","..HHSSSSSSSSHH..","..HSSSSSSSSSSH..","..HSSESSSSESSH..","..HSSSSSSSSSSH..","...SSSSSSSSSS...","...SSSSSSSSSS...","....HHHHHHHH....","...HHHHHHHHHH...","..HHHHBBBBHHHH..","..HHHBBBBBBHHH..","..HHBBBBBBBBHH..","...BBBBBBBBBB...","...WW......WW..."];
-(function(){const c=document.getElementById("lia"),x=c.getContext("2d");let opacos=0;
-LIA_MAP.forEach((r,y)=>{[...r].forEach((ch,px)=>{if(LIA_COLORS[ch]){x.fillStyle=LIA_COLORS[ch];x.fillRect(px,y,1,1);opacos++;}});});
-window.__liaOpacos=opacos;})();
+// Emblema próprio do Orquestra: batuta sobre pauta, desenhado em código
+(function(){const c=document.getElementById("emblema"),x=c.getContext("2d");
+x.strokeStyle="rgba(255,209,102,.55)";x.lineWidth=3;
+for(let i=0;i<5;i++){x.beginPath();x.moveTo(18,58+i*20);x.lineTo(174,58+i*20);x.stroke();}
+x.strokeStyle="#ffd166";x.lineWidth=7;x.lineCap="round";
+x.beginPath();x.moveTo(52,152);x.lineTo(138,44);x.stroke();
+x.fillStyle="#ff7aa8";x.beginPath();x.arc(142,40,13,0,7);x.fill();
+x.fillStyle="#9d8cff";x.beginPath();x.ellipse(66,132,17,12,-.4,0,7);x.fill();
+x.fillRect(80,74,6,58);x.beginPath();x.moveTo(80,74);x.quadraticCurveTo(112,84,104,112);x.quadraticCurveTo(98,92,80,88);x.fill();
+window.__emblema=true;})();
 // Ícone 16x16 desenhado em código: nota musical sobre fundo da cor do agente
 function icone(cor){const c=document.createElement("canvas");c.width=c.height=16;const x=c.getContext("2d");
 x.fillStyle=cor;x.beginPath();x.arc(5,12,3,0,7);x.fill();x.fillRect(7,2,2,10);x.fillRect(7,2,6,3);return c;}

@@ -1,16 +1,12 @@
 # Changelog
 
-## Padronização — 2026-12-14
+## 1.1.0 — 2026-12-14
 
-- LICENSE MIT completa (Copyright (c) 2026 allyxzs).
-- `.gitattributes` (HTML principal; Python é ferramenta de verificação) e
-  `.gitignore`.
-- `assets/grafico.svg`: mapa do catálogo (hub → 7 categorias → 10 agentes),
-  referenciado no README.
-- README reorganizado: GIF no topo logo após título/slogan, como rodar,
-  privacidade, testes (verify.py local × smoke no CI), estrutura e licença.
-- CI fixado em `ubuntu-24.04` (smoke + `py_compile`, sem Playwright).
-- `index.html` continua na raiz; publicação no GitHub Pages inalterada.
+- ARA 401 Sentinela entra no catálogo (11 agentes, nova categoria
+  Segurança); estatísticas e filtros acompanham.
+- Sprite da Lia removido do Orquestra, seguindo a regra nova da casa:
+  emblema próprio de regência (batuta sobre pauta) desenhado em código.
+- verify.py atualizado para 27 checks.
 
 ## 1.0.0 — 2026-12-14
 
