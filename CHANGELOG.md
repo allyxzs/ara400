@@ -1,5 +1,23 @@
 # Changelog
 
+## Catálogo 471–499 — 2026-12-14
+
+- Entradas 471–499 adicionadas ao catálogo (98 agentes, 10 categorias,
+  6 linguagens; o 463 continua livre e sem entrada): a leva de utilidades
+  locais 471 Vigia de Senhas, 472 Cofre de Notas, 473 LimpaMetadados,
+  474 Conversor Universal, 475 Azulejo, 476 Analista CSV, 477 Foco,
+  478 Hábitos, 479 Juros, 480 Teclado, 481 Contraste, 482 Compressor,
+  483 Extrator, 484 Ditado, 485 ArrumaDownloads, 486 Backup Local,
+  487 Bateria, 488 Roleta Gerador de Senhas, 489 Validador BR, 490 Roteiro,
+  491 Receituário, 492 Treino, 493 Flashcards, 494 Leitor RSS,
+  495 Diagramador, 496 Analista de Logs, 497 Bancada Testador de API,
+  498 Tipografia e 499 Arquivista Web, com slogans e portas.
+- Duas categorias novas, Utilidades e Casa e vida; as demais entradas
+  reaproveitam Segurança, Organização, Criação, Informação,
+  Monitoramento e Engenharia.
+- `assets/grafico.svg` estendido para os 98 agentes; README e verify.py
+  atualizados para os novos números.
+
 ## Catálogo 434–462, 464–470 — 2026-12-14
 
 - Entradas 434–462 e 464–470 adicionadas ao catálogo (69 agentes,

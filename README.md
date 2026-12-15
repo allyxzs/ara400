@@ -19,7 +19,7 @@ Cada ARA 4xx é um agente especialista em uma tarefa — publicar, organizar, mo
 
 O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, filtros por categoria e linguagem, e as estatísticas da linha — tudo em um único `index.html` na raiz do repositório (é esse arquivo que o GitHub Pages publica), sem dependências.
 
-![Mapa do catálogo: o hub Orquestra organiza 69 agentes em 8 categorias](assets/grafico.svg)
+![Mapa do catálogo: o hub Orquestra organiza 98 agentes em 10 categorias](assets/grafico.svg)
 
 ![A família completa no catálogo](assets/print-1-familia.png)
 
@@ -96,6 +96,35 @@ O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, 
 | [468](https://github.com/allyxzs/ara468) | Consulta | Engenharia | TypeScript | GraphQL: paginação, deprecados e profundidade |
 | [469](https://github.com/allyxzs/ara469) | Alicerce | Engenharia | Rust | Terraform: público, criptografia e pins |
 | [470](https://github.com/allyxzs/ara470) | Timão | Engenharia | Python | Kubernetes: limites, probes e privilégios |
+| [471](https://github.com/allyxzs/ara471) | Vigia de Senhas | Segurança | Go | Força de senhas local, sem gravar a senha |
+| [472](https://github.com/allyxzs/ara472) | Cofre de Notas | Segurança | TypeScript | Notas cifradas AES-GCM no seu disco |
+| [473](https://github.com/allyxzs/ara473) | LimpaMetadados | Segurança | Python | EXIF e metadados removidos localmente |
+| [474](https://github.com/allyxzs/ara474) | Conversor Universal | Utilidades | TypeScript | Unidades e moedas com taxas manuais |
+| [475](https://github.com/allyxzs/ara475) | Azulejo | Utilidades | Go | QR Code com encoder próprio, local |
+| [476](https://github.com/allyxzs/ara476) | Analista CSV | Utilidades | Python | Perfil, nulos, outliers e correlações de CSV |
+| [477](https://github.com/allyxzs/ara477) | Foco | Organização | TypeScript | Pomodoro local com sessões e estatísticas |
+| [478](https://github.com/allyxzs/ara478) | Hábitos | Organização | Python | Sequências e grade do ano, em arquivo local |
+| [479](https://github.com/allyxzs/ara479) | Juros | Casa e vida | Go | Compostos, Price e SAC mês a mês |
+| [480](https://github.com/allyxzs/ara480) | Teclado | Utilidades | Rust | Digitação: WPM, precisão e mapa de calor |
+| [481](https://github.com/allyxzs/ara481) | Contraste | Criação | TypeScript | Contraste WCAG, daltonismo e ajuste mínimo |
+| [482](https://github.com/allyxzs/ara482) | Compressor | Utilidades | Go | DEFLATE local sem tocar no original |
+| [483](https://github.com/allyxzs/ara483) | Extrator | Utilidades | Python | Texto e estrutura de arquivos locais |
+| [484](https://github.com/allyxzs/ara484) | Ditado | Informação | TypeScript | Transcrição corrigida palavra a palavra |
+| [485](https://github.com/allyxzs/ara485) | ArrumaDownloads | Organização | Go | Downloads por regras, dry-run reversível |
+| [486](https://github.com/allyxzs/ara486) | Backup Local | Organização | Python | Snapshots SHA-256 com ensaio de restauração |
+| [487](https://github.com/allyxzs/ara487) | Bateria | Monitoramento | Rust | Saúde da bateria lida do /sys |
+| [488](https://github.com/allyxzs/ara488) | Roleta Gerador de Senhas | Segurança | TypeScript | Frases-senha em português com entropia |
+| [489](https://github.com/allyxzs/ara489) | Validador BR | Utilidades | Go | CPF, CNPJ, Pix e placa conferidos localmente |
+| [490](https://github.com/allyxzs/ara490) | Roteiro | Casa e vida | Python | Viagem: paradas, dias e orçamento, sem rede |
+| [491](https://github.com/allyxzs/ara491) | Receituário | Casa e vida | TypeScript | Receitas com porções e lista de compras |
+| [492](https://github.com/allyxzs/ara492) | Treino | Casa e vida | Go | Séries, carga, 1RM e volume semanal |
+| [493](https://github.com/allyxzs/ara493) | Flashcards | Organização | Python | Repetição espaçada SM-2 local |
+| [494](https://github.com/allyxzs/ara494) | Leitor RSS | Informação | TypeScript | RSS e Atom sem rastreadores, guardados localmente |
+| [495](https://github.com/allyxzs/ara495) | Diagramador | Criação | Rust | DSL de diagramas gerando SVG local |
+| [496](https://github.com/allyxzs/ara496) | Analista de Logs | Engenharia | Go | Logs: picos, erros, IPs e linha do tempo |
+| [497](https://github.com/allyxzs/ara497) | Bancada Testador de API | Engenharia | Python | Coleções e asserções contra APIs locais |
+| [498](https://github.com/allyxzs/ara498) | Tipografia | Criação | TypeScript | Escala e ritmo com fontes do sistema |
+| [499](https://github.com/allyxzs/ara499) | Arquivista Web | Informação | Python | Snapshots locais de páginas web |
 
 ![Busca por "pulse" encontrando o ARA 426](assets/print-2-busca.png)
 
@@ -127,7 +156,7 @@ Ou use direto a versão publicada: https://allyxzs.github.io/ara400/
 
 ## Privacidade
 
-O Orquestra é um **catálogo estático**: os 69 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
+O Orquestra é um **catálogo estático**: os 98 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
 
 ## Testes
 
