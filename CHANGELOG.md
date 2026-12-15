@@ -1,5 +1,14 @@
 # Changelog
 
+## Catálogo 463 — 2026-12-14
+
+- Entrada 463 Dublê adicionada ao catálogo (99 agentes, 10 categorias,
+  6 linguagens): servidor mock local de APIs com gravação e replay
+  (Rust, Engenharia, porta 4630), com slogan. O número que tinha ficado
+  livre na sequência foi preenchido — agora são 401–499 sem buraco.
+- `assets/grafico.svg` regenerado para os 99 agentes; README e verify.py
+  atualizados para os novos números (Engenharia 59, Rust 11).
+
 ## Catálogo 471–499 — 2026-12-14
 
 - Entradas 471–499 adicionadas ao catálogo (98 agentes, 10 categorias,

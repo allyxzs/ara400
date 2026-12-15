@@ -19,7 +19,7 @@ Cada ARA 4xx é um agente especialista em uma tarefa — publicar, organizar, mo
 
 O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, filtros por categoria e linguagem, e as estatísticas da linha — tudo em um único `index.html` na raiz do repositório (é esse arquivo que o GitHub Pages publica), sem dependências.
 
-![Mapa do catálogo: o hub Orquestra organiza 98 agentes em 10 categorias](assets/grafico.svg)
+![Mapa do catálogo: o hub Orquestra organiza 99 agentes em 10 categorias](assets/grafico.svg)
 
 ![A família completa no catálogo](assets/print-1-familia.png)
 
@@ -89,6 +89,7 @@ O **Orquestra** é a porta de entrada da família: um catálogo vivo com busca, 
 | [460](https://github.com/allyxzs/ara460) | Muralha | Segurança | Go | CORS e headers por configs e respostas salvas |
 | [461](https://github.com/allyxzs/ara461) | Selo | Engenharia | Python | Licenças: permissivas × copyleft e conflitos |
 | [462](https://github.com/allyxzs/ara462) | Âncora | Engenharia | Go | Peso de assets web contra o orçamento |
+| [463](https://github.com/allyxzs/ara463) | Dublê | Engenharia | Rust | Mock local de APIs com gravação e replay |
 | [464](https://github.com/allyxzs/ara464) | Laço | Engenharia | TypeScript | Regex e ReDoS testados com limite local |
 | [465](https://github.com/allyxzs/ara465) | Fuso | Engenharia | Rust | Datas e fusos: ingênuo, ambíguo e DST |
 | [466](https://github.com/allyxzs/ara466) | Grafia | Engenharia | Python | Unicode: mojibake, invisíveis e homóglifos |
@@ -156,7 +157,7 @@ Ou use direto a versão publicada: https://allyxzs.github.io/ara400/
 
 ## Privacidade
 
-O Orquestra é um **catálogo estático**: os 98 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
+O Orquestra é um **catálogo estático**: os 99 agentes estão escritos no próprio `index.html` (constante `AGENTES`), que **não consulta a API do GitHub** nem faz chamadas de rede, não usa cookies nem armazenamento do navegador, e não pede senha ou login. Os únicos links externos são os cartões que apontam para `github.com/allyxzs/ara<número>` — e só são abertos se você clicar.
 
 ## Testes
 
