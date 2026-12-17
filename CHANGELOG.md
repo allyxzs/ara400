@@ -1,5 +1,27 @@
 # Changelog
 
+## Catálogo 400–999 — 2026-12-16
+
+- O Orquestra passa a catalogar as famílias ARA 400 a 999: **598 agentes**
+  (401–999), 14 categorias e 7 linguagens (incluindo "a confirmar" do 517).
+  Entraram os 499 agentes de 500–999: Domínio (5xx, 99), Automação (6xx, 100),
+  Engenharia (7xx, +100), Criação & Mídia (8xx, 100) e Inteligência &
+  Pesquisa (9xx, 100), com nome e função lidos dos READMEs reais e linguagem
+  detectada no repositório de cada agente.
+- Pré-existentes sem pasta local conferidos nos repositórios públicos:
+  510 Voice Operations (JavaScript), 516 Pesquisa Web (Python),
+  518 World Builder (JavaScript), 519 Casa Inteligente (TypeScript),
+  520 Inbox Zero (JavaScript), 700 Publicação Segura (Python),
+  701 Auto Tester (Python) e 702 Web Performance (TypeScript).
+- **515** segue como lacuna honesta: repositório privado antigo, sem dados
+  públicos — nenhum nome ou função inventados. O **517** Analista de Dados,
+  também privado, entra só com o nome do inventário da família e linguagem
+  "a confirmar".
+- `assets/grafico.svg` regenerado como mapa das seis famílias;
+  `verify.py` atualizado para os novos números (598 agentes, 14 categorias).
+- `assets/demo.gif` e prints **defasados** (ainda mostram os 99 da linha
+  400): sem navegador headless local nesta atualização para regenerar.
+
 ## Catálogo 463 — 2026-12-14
 
 - Entrada 463 Dublê adicionada ao catálogo (99 agentes, 10 categorias,
